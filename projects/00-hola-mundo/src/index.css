@@ -1,0 +1,15 @@
+body{
+    background-color: #222;
+    font-family: 'system-ui';
+    display: grid;
+    place-content: center;
+    min-height: 100wh;
+}
+
+.App{
+    display: flex;
+    flex-direction: column;
+    gap: 0rem;
+    justify-content: center;
+    align-items: center;
+}

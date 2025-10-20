@@ -1,0 +1,91 @@
+.tw-followCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #fff;
+  background-color: #1d1f23;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 12px 16px;
+  width: 100%;
+  font-family: system-ui, sans-serif;
+  transition: background 0.3s ease;
+}
+
+.tw-followCard:hover {
+  background-color: #2b2d31;
+}
+
+.tw-followCard-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.tw-followCard-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+
+.tw-followCard-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.tw-followCard-infoUserName {
+  opacity: 0.6;
+  font-size: 14px;
+}
+
+.tw-followCard-button {
+  cursor: pointer;
+  background-color: #eff3f4;
+  color: #000;
+  border: none;
+  border-radius: 999px;
+  padding: 6px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tw-followCard-button:hover {
+  background-color: #1c0ee1;
+  transition: 0.3s ease background-color;
+}
+
+/* 🔹 Estado: Siguiendo */
+.tw-followCard-button.is-following {
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid #555;
+}
+
+/* Efecto hover especial cuando ya sigues */
+.tw-followCard-button.is-following:hover {
+  background-color: rgba(255, 0, 0, 0.1);
+  color: #ff4444;
+  border: 1px solid #ff4444;
+}
+
+.tw-followCard-button.is-following:hover .tw-followCard-text {
+  content: "Dejar de seguir";
+}
+
+.tw-followCard-stopFollow {
+  display: none;
+}
+
+.tw-followCard-button.is-following:hover .tw-followCard-stopFollow {
+  display: block;
+}
+
+.tw-followCard-text {
+  display: block;
+}
+
+.tw-followCard-button.is-following:hover  .tw-followCard-text {
+  display: none;
+  transition: all;
+} 
